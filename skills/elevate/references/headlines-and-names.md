@@ -10,19 +10,11 @@ Whether the line lands in one second for a busy stranger. Whether it's the first
 
 A headline says one specific thing, at whatever length that takes. On a site's first screen that's usually short: a few words carrying a stance or a feeling. The compressed benefit slogan ("Work, simplified." "Ship faster.") is today's default, so a short line needs a point of view to beat it, and a longer line built on one specific fact can beat any short one.
 
-Don't describe what the thing does in the headline. "The all-in-one platform for managing your projects" is a label, and nobody stops scrolling for a label.
+Look for what changes for the reader. Sometimes saying exactly what you do is the strongest headline, especially when it answers the question that brought them there.
 
-When visitors arrive from a search or an ad, the headline or the line under it uses the words they searched, so they know straight away they've landed in the right place.
+For visitors arriving from search or an ad, use the words they searched in the headline or the line below it. Between them, make it clear what's on offer and who it's for. Give the second line something new to say.
 
-The line under the headline makes it plain what this is and who it's for, at the reader's level (what it does for them, not how it works), in new words. It never repeats the headline's key word.
-
-Don't picture the chore you're selling them out of. A line about doing the work well, on a product that does the work for them, puts them back in the chair they want to leave.
-
-Keep to one number per line. Two numbers in different units, or a relative date like "by Friday", make the reader calculate before they feel anything.
-
-If a line needs a beat to decode, say the life it stands for in words people use.
-
-Sell the shift. The top line is the new way things work for the reader, never the task the product performs.
+If the reader has to decode the line or do maths to see why it matters, simplify it.
 
 ## Taglines
 
@@ -57,8 +49,8 @@ Say exactly what happens: "Get the guide", "Book a call", "Start the trial". Kee
 
 Run this when the line or the name is the job. Inside a bigger piece, write a handful for the hero and move on.
 
-1. List the angles first: the specific fact, the enemy, the before and after, who it's for, the admission, the objection answered. Write three or four from each, so you get variety rather than twenty versions of one idea.
-2. Strike every one that describes, and every one that needs explaining.
+1. Try genuinely different angles. A revealing fact and a familiar frustration can lead to very different lines.
+2. Drop the lines that need explaining or give the reader no reason to care.
 3. Read the survivors cold, as a stranger would: the line alone, then in place on the page. Can they say what it means? Would they keep reading?
 4. Search for collisions before anyone falls in love with a name. If you can't search, say so.
 5. Bring one pick and defend it, with the runner-up and why it lost. A pick someone can reject does more than a menu of ten.

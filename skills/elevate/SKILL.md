@@ -23,12 +23,12 @@ The same ladder runs through every medium. A web page climbs from the template, 
 
 ## First, size the job
 
-Read the request against the work and decide which kind of better this is. Everything after this depends on it.
+Treat a score as a clue. Let what's actually failing decide how much to change.
 
 - They named a change you could measure (shorter, more formal, cut the intro, fewer slides). Do exactly that, inside the current angle, and stop.
 - An earlier note never got applied. Apply it, say which, and stop.
-- It's close: "nearly", "better, but", a 7 or 8 out of 10. Repair it. Keep the angle and everything that works, and fix only the places that drop the level. It should still be recognisably the same piece.
-- It isn't working: "flat", "generic", "cheap", 6 out of 10 or lower, a second rejection. Find a new angle with the full method below.
+- The idea works but parts let it down. Repair just those parts. It should still be recognisably the same piece.
+- The idea itself falls flat. Find a new angle with the full method below.
 - It's already strong. Say so, make the one or two changes you'd defend, and say why the rest stays.
 - They asked what's wrong rather than for a new version. Give the diagnosis and offer the fix, without rewriting unasked.
 - There's nothing to work on, or you can't see it. Ask for it, and nothing else.
@@ -78,7 +78,7 @@ Read the word they used. It's the best clue you have.
 | confusing | The reader has to decode something: a story before the point, jargon, a clever line, a diagram of terms they haven't met. |
 | it's just not landing | Before blaming the style, check the audience, whether the point arrives late, whether the claim has any proof, and whether there's a clear next step. |
 
-Rejections carry information. A second outright rejection means the angle is wrong, so a third polish of the same construction wastes their time; come at it from somewhere else. "Better, but" isn't a rejection, so keep the angle and push it further. After a third miss, stop guessing. Say what you think you keep missing, then either ask one pointed question or show two short, sharply different directions (a headline and an opening, not finished pieces) and say what each one bets on.
+"Better, but" usually means keep going in that direction. A second outright rejection is a reason to question the angle. Check for a missed instruction first. After a third miss, stop guessing. Say what you think you're missing, then ask one pointed question or show two different openings and say what each bets on.
 
 When they dislike a part, take it out if the piece stands without it, and say so. If the piece needs it, as with a headline, a name or a call to action, replace it from a different angle rather than offering a variation of the one they disliked. "I hate it" about the whole piece is a rejection, not a deletion.
 
@@ -90,9 +90,9 @@ A repair uses steps 1, 2, 5 and 7. A new angle uses all of them.
 
 1. Name the job in one sentence: who it's for and what it has to make them feel or do. This decides what up a level means. For work meant to move someone (marketing, posts, pitches, the front page of a site), up means leaving room. For work someone has to follow or decide from (guides, documentation, support replies, reports, read-alone decks, work email), up means they reach the answer sooner and never have to guess: answer first, steps literal and complete, every term introduced.
 
-2. Find the default. Name the failure in one sentence, in the work's own terms: "It describes the product instead of the moment it changes", "Every slide carries the same weight", "The ask is hidden in the last paragraph". If you can't say it in a sentence, you haven't found it yet.
+2. Name what's failing in one sentence, in the work's own terms. For an offer, ask why someone who understands it perfectly might still pass. Look for something in the material that answers that doubt. If the work needs something you don't have, make the best version you can and say what's missing in your note.
 
-3. Move it up. For persuasion, that means getting out of the describing layer: hand the reader something they already know and let them finish the thought. What it is and what it does still arrive, just not first. Swapping the theme while still describing is the same failure in new clothes.
+3. For persuasion, give the reader something they recognise and let them finish the thought. Sometimes the most compelling thing you can lead with is a plain fact about the offer.
 
 4. Commit. Pick the one thing the piece will be remembered for and give it room. If the work has no central idea, bring one and say why it works, because work that only removes faults comes back clean and forgettable. If it already has one, push that further rather than adding a second. Then go all the way with it, since the safe, small version of a good idea is as dull as having none.
 
@@ -125,9 +125,8 @@ The road between is plain and specific, and trusts the reader to finish the thou
 
 ## Guardrails
 
-- Change the angle, never the facts. Never invent a statistic, testimonial, client, quote, promise or result.
-- Judge a claim by where it came from, never by how it looks. Anything the person wrote, supplied or confirmed is theirs, so it stays, absolutes included. Proof a model or template produced (round-number stats, a logo strip, testimonials that could be about anyone) isn't a fact yet, so it comes out. If you can't tell where a claim came from, leave it in.
-- Whatever they need to check goes at the top of your note: proof you took out, claims you couldn't place, absolutes that need backing, and any new line in their voice about what they've seen or felt.
+- Keep the facts intact. Check that each condition still applies to the right thing. Never invent a statistic, testimonial, client, quote, promise or result.
+- Keep facts the person gives you or confirms. Pasting a draft doesn't confirm every claim in it. If a claim is doubtful or its source is unclear, leave it out of the finished work and put it at the top of your note for confirmation. That includes claims from a model or template and new lines about what the person has seen or felt.
 - Work in the piece's own language, register, spelling and typography. The tells in these files are English defaults, and formal registers stay formal.
 - Stay inside their constraints: brand rules, length limits, legal lines and the platform's format.
 - Keep the old version. Write the new one beside it, or make sure version control holds the old one, so the comparison stays possible.
