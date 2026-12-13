@@ -127,7 +127,7 @@ The road between is plain and specific, and trusts the reader to finish the thou
 
 ## Guardrails
 
-- Change the angle, never the facts. Never invent a statistic, testimonial, client, quote, promise or result.
+- Keep the facts intact. Check that each condition still applies to the right thing. Never invent a statistic, testimonial, client, quote, promise or result.
 - Keep facts the person gives you or confirms. Pasting a draft doesn't confirm every claim in it. If a claim is doubtful or its source is unclear, leave it out of the finished work and put it at the top of your note for confirmation. That includes claims from a model or template and new lines about what the person has seen or felt.
 - Work in the piece's own language, register, spelling and typography. The tells in these files are English defaults, and formal registers stay formal.
 - Stay inside their constraints: brand rules, length limits, legal lines and the platform's format.
