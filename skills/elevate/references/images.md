@@ -22,7 +22,7 @@ Keep the hero prop fully in view, and make props belong to the subject's world. 
 
 Make the picture agree with the argument. If the message is "one assistant that knows you", a crowd of robots says the opposite. Check every picture against the sentence it sits beside.
 
-Give each image one idea. In a set, hold one look across all of them and never repeat a composition.
+Give each image one idea. What makes it clear at a glance, at the size people will see it, without your explanation? In a set, keep the look and vary the composition.
 
 ## The second ditch
 
